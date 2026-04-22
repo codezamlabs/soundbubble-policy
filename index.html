@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Privacy Policy – SoundBubble</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f7f9fc;
+      font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      color: #1a1a2e;
+      line-height: 1.6;
+    }
+
+    /* header */
+    .hero {
+      background: linear-gradient(125deg, #1e1b4b 0%, #2e2a6e 45%, #4f46e5 100%);
+      padding: 3rem 1.5rem 3.5rem;
+      text-align: center;
+      border-bottom-left-radius: 32px;
+      border-bottom-right-radius: 32px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "🎵";
+      font-size: 200px;
+      opacity: 0.06;
+      position: absolute;
+      bottom: -30px;
+      right: -20px;
+      pointer-events: none;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: white;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    .hero .tagline {
+      font-size: 1rem;
+      margin-top: 0.5rem;
+      color: #cbd5ff;
+    }
+
+    .badge-modern {
+      display: inline-flex;
+      gap: 12px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 100px;
+      padding: 6px 20px;
+      margin-top: 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border: 1px solid rgba(255,255,255,0.25);
+      color: white;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    /* cards */
+    .card {
+      background: white;
+      border-radius: 28px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.03);
+      padding: 1.8rem 2rem;
+      margin-bottom: 1.8rem;
+      border: 1px solid #eef2ff;
+    }
+
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 1.2rem;
+      color: #1e1b4b;
+    }
+
+    .section-icon {
+      font-size: 1.6rem;
+    }
+
+    .highlight-box {
+      background: #f0f4fe;
+      border-left: 5px solid #4f46e5;
+      border-radius: 16px;
+      padding: 1.2rem 1.5rem;
+      margin-bottom: 1.2rem;
+      font-weight: 500;
+      color: #1e1b4b;
+    }
+
+    ul.clean-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul.clean-list li {
+      padding: 0.6rem 0 0.6rem 1.8rem;
+      position: relative;
+      border-bottom: 1px solid #f0f2f8;
+    }
+
+    ul.clean-list li:last-child {
+      border-bottom: none;
+    }
+
+    ul.clean-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #4f46e5;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    /* table */
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      font-size: 0.9rem;
+    }
+
+    .perm-table th {
+      text-align: left;
+      background: #f5f3ff;
+      padding: 0.9rem 1.2rem;
+      font-weight: 700;
+      color: #2d2a5e;
+    }
+
+    .perm-table td {
+      padding: 0.9rem 1.2rem;
+      border-bottom: 1px solid #edf2f7;
+      vertical-align: top;
+    }
+
+    .perm-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .tag-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin: 1rem 0;
+    }
+
+    .tag {
+      background: #f1f5f9;
+      border-radius: 40px;
+      padding: 0.25rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #1e293b;
+    }
+
+    .green-note {
+      background: #ecfdf5;
+      border-radius: 16px;
+      padding: 1rem 1.2rem;
+      color: #065f46;
+      font-size: 0.9rem;
+      margin-top: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      border-top: 1px solid #e2e8f0;
+      margin-top: 1rem;
+      padding: 2rem 1rem;
+      font-size: 0.8rem;
+      color: #5b6e8c;
+    }
+
+    a {
+      color: #4f46e5;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 1.8rem; }
+      .card { padding: 1.3rem; }
+      h2 { font-size: 1.3rem; }
+      .perm-table th, .perm-table td { padding: 0.7rem; font-size: 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>🔊 SoundBubble</h1>
+  <div class="tagline">Floating volume control • Offline first • Zero data collection</div>
+  <div class="badge-modern">
+    <span>🔒 Privacy by design</span>
+    <span>•</span>
+    <span>📅 Effective: April 22, 2026</span>
+  </div>
+</div>
+
+<main>
+
+  <!-- Intro -->
+  <div class="card">
+    <h2><span class="section-icon">✨</span> Welcome</h2>
+    <p><strong>SoundBubble</strong> (com.codezamlabs.soundbubble) is developed by <strong>Codezam Labs</strong>. This privacy policy explains exactly how we handle your information — spoiler: we don't collect anything. The app works completely offline, requires no account, and never sends data anywhere.</p>
+  </div>
+
+  <!-- Zero data promise -->
+  <div class="card">
+    <h2><span class="section-icon">🔒</span> Zero‑Data Promise</h2>
+    <div class="highlight-box">
+      📡 <strong>No internet. No servers. No tracking.</strong> Everything stays on your device.
+    </div>
+    <ul class="clean-list">
+      <li><strong>No personal data</strong> — name, email, phone, address: never collected</li>
+      <li><strong>No advertising ID</strong> — we never access or transmit the Android Advertising ID</li>
+      <li><strong>No analytics, crash reporting, or Firebase</strong> — zero third-party SDKs</li>
+      <li><strong>No account required</strong> — use instantly, 100% anonymous</li>
+      <li><strong>No cloud backup</strong> — preferences stored only on your device</li>
+    </ul>
+  </div>
+
+  <!-- Permissions -->
+  <div class="card">
+    <h2><span class="section-icon">🛡️</span> Permissions explained</h2>
+    <p style="margin-bottom: 1rem;">SoundBubble requests only the permissions needed for floating volume control. None are used to collect data.</p>
+    <table class="perm-table">
+      <thead>
+        <tr><th>Permission</th><th>Why it's needed</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>SYSTEM_ALERT_WINDOW</strong><br><span style="font-size:0.75rem;">Draw over other apps</span></td><td>Displays the floating bubble on top of other apps — core feature.</td></tr>
+        <tr><td><strong>FOREGROUND_SERVICE</strong></td><td>Keeps bubble active while using other apps (Android requirement).</td></tr>
+        <tr><td><strong>MODIFY_AUDIO_SETTINGS</strong></td><td>Adjusts volume for ringtone, media, alarm, and calls. No audio recording.</td></tr>
+        <tr><td><strong>POST_NOTIFICATIONS</strong></td><td>Shows persistent notification for foreground service (Android 13+).</td></tr>
+        <tr><td><strong>RECEIVE_BOOT_COMPLETED</strong></td><td>Optional auto-start of bubble after device reboot.</td></tr>
+        <tr><td><strong>ACCESS_NOTIFICATION_POLICY</strong></td><td>Controls ringer mode (Ring/Vibrate/Silent) and Do Not Disturb. <strong>Does NOT read notification content or messages.</strong></td></tr>
+      </tbody>
+    </table>
+    <div class="green-note">
+      ✅ None of these permissions collect, transmit, or access personal data, files, or identifiers.
+    </div>
+  </div>
+
+  <!-- Local storage -->
+  <div class="card">
+    <h2><span class="section-icon">💾</span> Data stored on your device</h2>
+    <p>SoundBubble saves only your preferences locally using Android DataStore. This information never leaves your phone:</p>
+    <ul class="clean-list">
+      <li>Bubble appearance (opacity, size, color)</li>
+      <li>Last bubble position on screen</li>
+      <li>Service enabled state and ringer mode preference</li>
+    </ul>
+    <p style="margin-top: 1rem; background: #f8fafc; border-radius: 16px; padding: 0.7rem 1rem;">🗑️ <strong>Clear data anytime:</strong> Settings → Apps → SoundBubble → Clear storage. We have no remote servers to delete from.</p>
+  </div>
+
+  <!-- What we do NOT collect - CRITICAL for Google Play -->
+  <div class="card">
+    <h2><span class="section-icon">🚫</span> Data we do NOT collect</h2>
+    <div class="tag-group">
+      <span class="tag">📍 No location</span>
+      <span class="tag">📞 No contacts</span>
+      <span class="tag">🎤 No microphone</span>
+      <span class="tag">📷 No camera</span>
+      <span class="tag">📨 No messages</span>
+      <span class="tag">🆔 No Advertising ID</span>
+      <span class="tag">📊 No analytics</span>
+      <span class="tag">💳 No payment info</span>
+      <span class="tag">🔐 No device identifiers</span>
+    </div>
+    <ul class="clean-list" style="margin-top: 0.5rem;">
+      <li><strong>Android Advertising ID</strong> — we do NOT access, collect, or transmit the advertising identifier or any resettable device ID.</li>
+      <li>No name, email, phone number, or any personally identifiable information (PII).</li>
+      <li>No audio recordings, files, call logs, or browsing history.</li>
+      <li>No crash reports or performance tracking tools.</li>
+    </ul>
+    <div class="highlight-box" style="margin-top: 1rem;">
+      🔌 <strong>Third-party SDKs: NONE.</strong> No Firebase, AdMob, Facebook, Amplitude, or any tracking SDK.
+    </div>
+  </div>
+
+  <!-- Google Play Data Safety alignment -->
+  <div class="card">
+    <h2><span class="section-icon">📋</span> Google Play Data Safety</h2>
+    <p>In compliance with Google Play's Data Safety policy, SoundBubble declares it does <strong>not</strong> collect, share, or process:</p>
+    <ul class="clean-list">
+      <li>Location, personal info (name, email, address, phone)</li>
+      <li>Financial or payment information</li>
+      <li>Health, fitness, or biometric data</li>
+      <li>Messages, SMS, or any communication content</li>
+      <li>Photos, videos, or audio files</li>
+      <li>Calendar, contacts, or call logs</li>
+      <li>App activity, web browsing, or search history</li>
+      <li>Crash logs or diagnostics</li>
+      <li>Android Advertising ID or any device identifier</li>
+    </ul>
+    <div class="green-note">✅ Because we collect nothing, there is no data sharing — with anyone, ever.</div>
+  </div>
+
+  <!-- Children -->
+  <div class="card">
+    <h2><span class="section-icon">👶</span> Children's privacy</h2>
+    <p>SoundBubble is designed for <strong>all ages</strong> (under 5 to 18+). We do not knowingly collect any personal information from anyone, including children under 13. The app operates fully offline with no tracking, no targeted content, and no risk to children's privacy.</p>
+    <p>We fully comply with <strong>COPPA</strong> and <strong>GDPR-K</strong> — no data collection means no consent required.</p>
+  </div>
+
+  <!-- Security -->
+  <div class="card">
+    <h2><span class="section-icon">🔐</span> Security</h2>
+    <p>SoundBubble has <strong>no internet permission</strong> and transmits zero data. There is no risk of remote data breaches, server leaks, or unauthorized access from our side. Your preferences live in your device's protected app sandbox, inaccessible to other apps.</p>
+    <p><strong>No cloud. No backend. No risk.</strong></p>
+  </div>
+
+  <!-- Policy updates -->
+  <div class="card">
+    <h2><span class="section-icon">📌</span> Changes to this policy</h2>
+    <p>If we update this Privacy Policy, changes will be posted on this page with a new effective date. Continued use of the app means acceptance of the updated policy. Because we never add tracking, changes will be rare.</p>
+    <p class="tag" style="display: inline-block; margin-top: 0.8rem;">Last updated: April 22, 2026</p>
+  </div>
+
+  <!-- Contact -->
+  <div class="card">
+    <h2><span class="section-icon">✉️</span> Contact us</h2>
+    <p>If you have questions about this Privacy Policy or SoundBubble, contact the developer:</p>
+    <div style="background: #f1f4ff; border-radius: 20px; padding: 1.2rem; margin-top: 1rem;">
+      <p><strong>Developer:</strong> Codezam Labs</p>
+      <p><strong>Email:</strong> <a href="mailto:mahmudebnezaman@softifybd.com">mahmudebnezaman@softifybd.com</a></p>
+      <p><strong>Package name:</strong> com.codezamlabs.soundbubble</p>
+    </div>
+    <p style="margin-top: 1rem; font-size: 0.85rem;">For data deletion: simply clear app data via Android settings — we have no backend to delete from.</p>
+  </div>
+
+  <!-- Compliance summary -->
+  <div class="card" style="background: #fafbff;">
+    <h2><span class="section-icon">⚖️</span> Regulatory compliance</h2>
+    <p>✅ <strong>GDPR</strong> (Art. 5, 13): No personal data, no processing<br>
+    ✅ <strong>CCPA/CPRA</strong>: No data collection, no sale of personal info<br>
+    ✅ <strong>Google Play Policies</strong>: Fully compliant with User Data, Advertising ID, and Permissions rules<br>
+    ✅ <strong>COPPA</strong>: No collection, safe for all ages</p>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Codezam Labs — SoundBubble: Floating Volume Control for Android</p>
+  <p style="margin-top: 6px;">No data collected. Period.</p>
+</footer>
+
+</body>
+</html>
